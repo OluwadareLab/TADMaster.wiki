@@ -10,3 +10,20 @@
 	The full TADMaster suite allows you to upload your chromosome contact data in a variety of input formats, select normalization methods to apply to 
 	your data, select methods to identify TADs, and visualize the results. 
         </p>
+
+<hr>
+	<h3>Visualization and Analysis</h3>
+	<p>
+	If you already have TAD bed files and chromosome contact data, then we also provide visualization and an analysis suite.
+        </p>
+<hr>
+	<h3>Reupload Previous Jobs</h3>
+	<p>
+	If you want to reupload a previous submitted job that was removed from our servers, then you can upload your zipped job folder here. Please note that if any
+	changes were made to the job files the upload will be unsucessful. 
+        </p>
+<div>
+            <h2 class="inter"> Contacts </h2>
+            <p>If you have any question or contribution, Kindly contact. <a href="mailto:ooluwada@uccs.edu">Prof. Oluwatosin Oluwadare</a></p>
+          </div>
+
