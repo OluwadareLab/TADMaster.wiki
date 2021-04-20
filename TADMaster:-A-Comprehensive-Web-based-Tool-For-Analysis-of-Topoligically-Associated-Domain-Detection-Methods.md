@@ -1,6 +1,8 @@
  
-        **  ##   TADMaster: A Comprehensive Web-based Tool For Analysis of Topologically Associated Domain Detection Methods ** 
-         
+    <h2 class="mb-5 header_text" style="text-align: center; font-size: 35px;">
+           TADMaster: A Comprehensive Web-based Tool For Analysis of Topologically Associated Domain Detection Methods  
+        </h2>
+   
 
 
 ![image summary](http://biomlearn.uccs.edu/static/image/testing.jpg)
