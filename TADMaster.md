@@ -1,7 +1,8 @@
  
-    <h2 class="mb-5 header_text" style="text-align: center; font-size: 35px;">
-           TADMaster: A Comprehensive Web-based Tool For Analysis of Topologically Associated Domain Detection Methods  
+   <h2 class="mb-5 header_text" style="text-align: center; font-size: 35px;">
+            <b style="color: #708090;" class="popins"> TADMaster: A Comprehensive Web-based Tool For Analysis of Topologically Associated Domain Detection Methods </b>
         </h2>
+
    
 
 
