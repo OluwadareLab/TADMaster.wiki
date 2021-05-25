@@ -8,5 +8,6 @@
 ### **Introduction**
 
 * [TadMaster](https://github.com/OluwadareLab/TADMaster/wiki#tadmaster)
-* [Methods](https://github.com/OluwadareLab/TADMaster/wiki/Methods)
+* [Visualization and Analysis](https://github.com/OluwadareLab/TADMaster/wiki#visualization-and-analysis)
+* [Contacts](https://github.com/OluwadareLab/TADMaster/wiki#-contacts-)
 * [Contacts](https://github.com/OluwadareLab/TADMaster/wiki#-contacts-)
