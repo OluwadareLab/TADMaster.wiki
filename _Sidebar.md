@@ -1,8 +1,8 @@
 **Wiki**
 
-*[Home](https://github.com/OluwadareLab/TADMaster/wiki)*
+*[Home](https://github.com/OluwadareLab/TADMaster/wiki)
 
 **Getting started on Windows**
 
-*[Input](https://github.com/OluwadareLab/TADMaster/wiki/Input)
-*[Methods](https://github.com/OluwadareLab/TADMaster/wiki/Methods)
+* [Input](https://github.com/OluwadareLab/TADMaster/wiki/Input)
+* [Methods](https://github.com/OluwadareLab/TADMaster/wiki/Methods)
