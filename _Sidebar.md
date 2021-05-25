@@ -1,6 +1,6 @@
 **Wiki**
 
-*[Home](https://github.com/OluwadareLab/TADMaster/wiki)
+* [Home](https://github.com/OluwadareLab/TADMaster/wiki)
 
 **Getting started on Windows**
 
