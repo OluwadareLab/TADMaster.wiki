@@ -7,6 +7,6 @@
 
 ### **Introduction**
 
-* [Input](https://github.com/OluwadareLab/TADMaster/wiki/Input)
+* [TadMaster](https://github.com/OluwadareLab/TADMaster/wiki#tadmaster)
 * [Methods](https://github.com/OluwadareLab/TADMaster/wiki/Methods)
 * [Contacts](https://github.com/OluwadareLab/TADMaster/wiki#-contacts-)
