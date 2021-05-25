@@ -1,4 +1,4 @@
-**Wiki**
+**TADMaster**
 
 * [Home](https://github.com/OluwadareLab/TADMaster/wiki)
 
