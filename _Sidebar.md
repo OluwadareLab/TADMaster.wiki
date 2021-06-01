@@ -1,7 +1,7 @@
 ### **TADMaster**
 
 * [TADMaster](https://github.com/OluwadareLab/TADMaster/wiki#tadmaster)
-* [Input](https://github.com/OluwadareLab/TADMaster/wiki/Input)
+* [Visualization and analysis](https://github.com/OluwadareLab/TADMaster/wiki#visualization-and-analysis)
 * [Methods](https://github.com/OluwadareLab/TADMaster/wiki/Methods)
 * [Normalization](https://github.com/OluwadareLab/TADMaster/wiki/Normalization)
 
