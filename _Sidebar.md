@@ -3,7 +3,7 @@
 * [TADMaster](https://github.com/OluwadareLab/TADMaster/wiki#tadmaster)
 * [Visualization and analysis](https://github.com/OluwadareLab/TADMaster/wiki#visualization-and-analysis)
 * [Reupload Previous Jobs](https://github.com/OluwadareLab/TADMaster/wiki#reupload-previous-jobs)
-* [Normalization](https://github.com/OluwadareLab/TADMaster/wiki/Normalization)
+* [Contacts](https://github.com/OluwadareLab/TADMaster/wiki#-contacts-)
 
 ### **Visualization and Analysis**
 * [Introduction](https://github.com/OluwadareLab/TADMaster/wiki)
