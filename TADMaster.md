@@ -10,7 +10,7 @@ Input
 Normalization
 </h3>
 
-![image summary](http://biomlearn.uccs.edu/static/image/norm.jpg)\
+![image summary](http://biomlearn.uccs.edu/static/image/norm.jpg)
 
 <h3>
 Methods
