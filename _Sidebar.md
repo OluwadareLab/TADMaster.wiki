@@ -19,4 +19,4 @@
  
 
 ### **Reupload Previous Jobs**
-* [Upload](https://github.com/OluwadareLab/TADMaster/wiki)
+* [Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
