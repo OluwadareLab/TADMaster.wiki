@@ -18,9 +18,5 @@
 * [Review](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#review)
  
 
-
 ### **Reupload Previous Jobs**
-* [Introduction](https://github.com/OluwadareLab/TADMaster/wiki)
-* [Input](https://github.com/OluwadareLab/TADMaster/wiki/Input)
-* [Methods](https://github.com/OluwadareLab/TADMaster/wiki/Methods)
-* [Normalization](https://github.com/OluwadareLab/TADMaster/wiki/Normalization)
+* [Upload](https://github.com/OluwadareLab/TADMaster/wiki)
