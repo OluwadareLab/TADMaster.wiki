@@ -14,9 +14,9 @@
 
 ### **Visualization and Analysis**
 * [Input](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#input)
-* [Input](https://github.com/OluwadareLab/TADMaster/wiki/Input)
+* [Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#bed-file)
 * [Methods](https://github.com/OluwadareLab/TADMaster/wiki/Methods)
-* [Normalization](https://github.com/OluwadareLab/TADMaster/wiki/Normalization)
+ 
 
 
 ### **Reupload Previous Jobs**
