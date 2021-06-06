@@ -6,14 +6,14 @@ Step 1: Input
 
 **Complete the fields with the required information to get your job submission started:**
 
-| Field	|  Description	| Default |
-| --- | --- |--- |
-| Hi-C Format |	A reference genome file having extension. fa, .mfa, .fna or similar. For example human genome(GRCh37/hg19) | NA |
-|Title |	The output directory path to output the script	| NA |
-|Chromosome| Two options are made available for indexing. Select `bwa- Burrows-Wheeler alignment` or `Bowtie2`.|bwa |
-|Description|	Browse and select the binary file for the chosen tool,<br> `bwa`: Select the `bwa` binary you compiled from bwa-* directory.<br> `Bowtie2`: Select the` bowtie2-build` indexer from the bowtie2-* directory|NA |
-|Email|	Specify the number of cores to use for multithreading. <br> This Option is available only for the bowtie2-build indexer. Specify the number of threads to use for this task. More threads means less processing time taken.|	3 |
-|Resolution |	This button generates a shell script (.sh) that is executed automatically for Linux/Mac OS users.. | |	
+| Field	|  Description	| 
+| --- | --- |
+| Hi-C Format |	Select the format that your input contact Hi-C data is in. We have provided 5 formats which are .hic, .cool, .h5, Square matrix (NxN), Sparse matrix (three-column) | 
+|Title | Provide a title for your job submission	| 
+|Chromosome| Our tool can only extract TAD per chromosome. Hence specify the chromosome number for this job| 
+|Description|	Provide a brief description for this on. This will be helpful in case you make multiple submission|
+|Email|	Provide the email address where we would send you a notification when your job is completed. Please confirm that the email address you provide is correct| 
+|Resolution |	Resolution for the input contact matrix  in basepairs. For example 40kb = 40000, 10kb = 10000  | 
 
 *An example screenshot is provided below:*
 
