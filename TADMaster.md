@@ -3,10 +3,10 @@
 <h3>
 Step 1: Input
 </h3>
+
 **Complete the fields with the required information to get your job submission started:**
 
 ![image summary](http://biomlearn.uccs.edu/static/image/input.jpg)
-
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
