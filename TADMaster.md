@@ -3,8 +3,9 @@ The full TADMaster suite allows you to upload your chromosome contact data in a 
 <h3>
 Step 1: Input
 </h3>
+
 ![image summary](http://biomlearn.uccs.edu/static/image/input.jpg)
-<hr>
+
 Complete the fields with the required information:
 
 | Field	|  Description	| Default |
