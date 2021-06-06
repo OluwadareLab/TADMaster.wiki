@@ -6,6 +6,7 @@ Step 1: Input
 ![image summary](http://biomlearn.uccs.edu/static/image/input.jpg)
 <hr>
 Complete the fields with the required information:
+
 | Field	|  Description	| Default |
 | --- | --- |--- |
 | Input Reference Genome file |	A reference genome file having extension. fa, .mfa, .fna or similar. For example human genome(GRCh37/hg19) | NA |
@@ -15,7 +16,6 @@ Complete the fields with the required information:
 |Number of threads |	Specify the number of cores to use for multithreading. <br> This Option is available only for the bowtie2-build indexer. Specify the number of threads to use for this task. More threads means less processing time taken.|	3 |
 |Execute |	This button generates a shell script (.sh) that is executed automatically for Linux/Mac OS users.. | |	
 
-*See a Sc
 <h3>
 Normalization
 </h3>
