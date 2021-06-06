@@ -6,7 +6,7 @@ Step 1: Input
 
 ![image summary](http://biomlearn.uccs.edu/static/image/input.jpg)
 
-*Complete the fields with the required information:*
+**Complete the fields with the required information:**
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
