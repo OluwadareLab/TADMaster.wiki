@@ -51,7 +51,7 @@ We selected four methods: Armatus, Catch, DI, and Topdom
 
 ***
 <h3>
-Step 4: Review
+Step 4: Review and Data Upload
 </h3>
 
 ***
