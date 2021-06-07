@@ -28,25 +28,35 @@ Select the Normalization Methods you want to be applied to the input data or Alt
 Click on the **_Next Button_** to continue
 
 *An example screenshot is provided below:*
-![image summary](http://biomlearn.uccs.edu/static/image/norm.png)
+![image summary](http://biomlearn.uccs.edu/static/image/normalization.png)
 
 <h3>
-
-Step 3: Methods
+Step 3: Method
 </h3>
 
 Select the TAD Methods to use for the TAD extraction out of the 12 provided. **Select Atleast 2 methods** 
 **Please note:**
 
-Arrowhead: Arrowhead is only compatible with .hic input data type.
+Arrowhead: Arrowhead is only compatible with .hic input data type. 
 HiCExplorer: HiC Explorer is not compatible with sparse or NxN input data types.
 
 We selected four methods: Armatus, Catch, DI, and Topdom
 ![image summary](http://biomlearn.uccs.edu/static/image/methods.jpg)
 
 <h3>
-Review
+Step 4: Review
 </h3>
 
-[mESC Chromosome 19](http://biomlearn.uccs.edu/static/image/uij.chr19
-![image summary](http://biomlearn.uccs.edu/static/image/review.jpg)
+_Instructions_:
+
+* Review all the information and make sure they are correct.
++ Upload your input dataset.
++ Press the Back Button to Go back and make changes to your settings.
++ The form will be automatically submitted once you submit the input data.  
+
+For this example we use [mESC Chromosome 19](http://biomlearn.uccs.edu/static/image/uij.chr19)
+![image summary](http://biomlearn.uccs.edu/static/image/review.png)
+
+
+Finally, you get th submission report:
+ ![image summary](http://biomlearn.uccs.edu/static/image/success.png)
