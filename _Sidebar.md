@@ -2,15 +2,15 @@
 * [Home](https://github.com/OluwadareLab/TADMaster/wiki#-------------tadmaster-a-comprehensive-web-based-tool-for-analysis-of-topologically-associated-domain-detection-methods---------)
 
 # **TADMaster**
-* [Input](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster/_edit#step-1-input)
-* [Normalization](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-2-normalization)
-* [Methods](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-3-method)
-* [Review and Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-4-review-and-data-upload)
+* [Step 1: Input](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster/_edit#step-1-input)
+* [Step 2: Normalization](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-2-normalization)
+* [Step 3: Methods](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-3-method)
+* [Step 4: Review and Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-4-review-and-data-upload)
 
 # **Visualization and Analysis**
-* [Input](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#input)
-* [Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#bed-file)
-* [Review](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#review)
+* [Step 1: Input](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#input)
+* [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#bed-file)
+* [Step 3: Review](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#review)
  
 # **Reupload Previous Jobs**
 * [Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
