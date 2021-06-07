@@ -7,7 +7,7 @@ Step 1: Input
 **Complete the fields with the required information to get your job submission started:** You can follow the example below
 
 | Field	|  Description	| Exmaple |
-| --- | --- |
+| --- | --- | --- |
 | Hi-C Format |	Select the format that your input contact Hi-C data is in. We have provided 5 formats which are .hic, .cool, .h5, Square matrix (NxN), Sparse matrix (three-column) | [mESC Chromosome 19](http://biomlearn.uccs.edu/static/image/uij.chr19) |
 |Title | Provide a title for your job submission | Nature Dixon et al, 2012 mESC Data |
 |Chromosome| Our tool can only extract TAD per chromosome. Hence specify the chromosome number for this job. **Number only** | 19 |
