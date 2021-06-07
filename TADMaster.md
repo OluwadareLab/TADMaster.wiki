@@ -15,7 +15,7 @@ Step 1: Input
 |Email|	Provide the email address where we would send you a notification when your job is completed. Please confirm that the email address you provide is correct| "your email address" |
 |Resolution |	Resolution for the input contact matrix  in basepairs. For example 40kb = 40000, 10kb = 10000  | 40000 |
 
-Click on the _Next Button_ to continue
+Click on the **_Next Button_** to continue
 *An example screenshot is provided below:*
 
 ![image summary](http://biomlearn.uccs.edu/static/image/input.png)
@@ -23,16 +23,25 @@ Click on the _Next Button_ to continue
 <h3>
 Step 2: Normalization
 </h3>
-**Complete the fields with the required information to get your job submission started:** You can follow the example below
 
+Select the Normalization Methods you want to be applied to the input data or Alternatively, you can skip normalization if your data is already normalized. For this example, we select the 5 normalization methods Vanilla Coverage (VC) and Iterative correction, and Eigenvector Decomposition (ICE)
+Click on the **_Next Button_** to continue
 
-![image summary](http://biomlearn.uccs.edu/static/image/norm.jpg)
+*An example screenshot is provided below:*
+![image summary](http://biomlearn.uccs.edu/static/image/norm.png)
 
 <h3>
 
 Step 3: Methods
 </h3>
 
+Select the TAD Methods to use for the TAD extraction out of the 12 provided. **Select Atleast 2 methods** 
+**Please note:**
+
+Arrowhead: Arrowhead is only compatible with .hic input data type.
+HiCExplorer: HiC Explorer is not compatible with sparse or NxN input data types.
+
+We selected four methods: Armatus, Catch, DI, and Topdom
 ![image summary](http://biomlearn.uccs.edu/static/image/methods.jpg)
 
 <h3>
