@@ -1,10 +1,5 @@
 ### **Introduction**
 
-* [TADMaster](https://github.com/OluwadareLab/TADMaster/wiki#tadmaster)
-* [Visualization and analysis](https://github.com/OluwadareLab/TADMaster/wiki#visualization-and-analysis)
-* [Reupload Previous Jobs](https://github.com/OluwadareLab/TADMaster/wiki#reupload-previous-jobs)
-* [Contacts](https://github.com/OluwadareLab/TADMaster/wiki#-contacts-)
-
 ### **TADMaster**
 * [Input](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster/_edit#step-1-input)
 * [Normalization](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-2-normalization)
