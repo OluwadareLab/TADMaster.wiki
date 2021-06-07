@@ -15,6 +15,7 @@ Step 1: Input
 |Email|	Provide the email address where we would send you a notification when your job is completed. Please confirm that the email address you provide is correct| "your email address" |
 |Resolution |	Resolution for the input contact matrix  in basepairs. For example 40kb = 40000, 10kb = 10000  | 40000 |
 
+Click on the _Next Button_ to continue
 *An example screenshot is provided below:*
 
 ![image summary](http://biomlearn.uccs.edu/static/image/input.jpg)
@@ -22,6 +23,8 @@ Step 1: Input
 <h3>
 Step 2: Normalization
 </h3>
+**Complete the fields with the required information to get your job submission started:** You can follow the example below
+
 
 ![image summary](http://biomlearn.uccs.edu/static/image/norm.jpg)
 
