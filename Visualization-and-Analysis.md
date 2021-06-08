@@ -21,18 +21,25 @@ Once you upload the correct dataset, the **tool automatically continues** to the
 
 *An example screenshot is provided below:*
 
-<kbd>![image summary](http://biomlearn.uccs.edu/static/image/analysis_input.png)</kbd>
+<kbd>![image summary](http://biomlearn.uccs.edu/static/image/analysis_input.png)<kbd>!
 
+***
 <h3>
 Step 2:  BED file
 </h3>
 
-Here the user will upload two bed files
-![image summary](http://biomlearn.uccs.edu/static/image/bed.jpg)
+***
 
+Here the user will upload two bed files
+<kbd>!![image summary](http://biomlearn.uccs.edu/static/image/bed.jpg)<kbd>!
+
+***
 <h3>
 Step 3: Review
 </h3>
 
-![image summary](http://biomlearn.uccs.edu/static/image/success.jpg)
+***
+
+Finally, you get the submission report:
+<kbd>!![image summary](http://biomlearn.uccs.edu/static/image/success.jpg)<kbd>!
 
