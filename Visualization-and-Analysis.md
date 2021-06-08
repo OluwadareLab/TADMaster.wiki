@@ -24,13 +24,14 @@ Once you upload the correct dataset, the **tool automatically continues** to the
 <kbd>![image summary](http://biomlearn.uccs.edu/static/image/analysis_input.png)</kbd>
 
 <h3>
-Step 2: Upload two BED file
+Step 2:  BED file
 </h3>
 
+Here the user will upload two bed files
 ![image summary](http://biomlearn.uccs.edu/static/image/bed.jpg)
 
 <h3>
-Review
+Step 3: Review
 </h3>
 
 ![image summary](http://biomlearn.uccs.edu/static/image/success.jpg)
