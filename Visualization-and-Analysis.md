@@ -1,13 +1,30 @@
-<p>If you already have a TAD bed files and chromosome contact data, then we also provide visualization and an analysis suite.</p>
+**This tool is for users to visualize their existing TAD bed files and chromosome contact data**
 
+***
 <h3>
-Input
+Step 1: Data Upload
 </h3>
 
-![image summary](http://biomlearn.uccs.edu/static/image/analysis_input.jpg)
+***
+
+**Complete the fields with the required information to get your job submission started:** You can follow the example below
+
+| Field	|  Description	| Exmaple |
+| --- | --- | --- |
+| Hi-C Format |	Select the format that your input contact Hi-C data is in. We have provided 5 formats which are .hic, .cool, .h5, Square matrix (NxN), Sparse matrix (three-column) | Select N * N Matrix |
+|Chromosome| Our tool can only extract TAD per chromosome. Hence specify the chromosome number for this job. **Number only** | 19 |
+|Email|	Provide the email address where we would send you a notification when your job is completed. Please confirm that the email address you provide is correct| "your email address" |
+|Resolution |	Resolution for the input contact matrix in basepairs. For example 40kb = 40000, 10kb = 10000  | 40000 |
+|Contact Matrix| Upload the contact matrix in the format specified |Upload the Dataset|
+
+Once you upload the correct dataset, the **tool automatically continues** to the next page.
+
+*An example screenshot is provided below:*
+
+<kbd>![image summary](http://biomlearn.uccs.edu/static/image/analysis_input.png)</kbd>
 
 <h3>
-BED file
+Step 2: Upload two BED file
 </h3>
 
 ![image summary](http://biomlearn.uccs.edu/static/image/bed.jpg)
