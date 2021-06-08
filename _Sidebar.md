@@ -8,7 +8,7 @@
 * [Step 4: Review and Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-4-review-and-data-upload)
 
 # **Visualization and Analysis**
-* [Step 1: Input](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#input)
+* [Step 1: Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#input)
 * [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#bed-file)
 * [Step 3: Review](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#review)
  
