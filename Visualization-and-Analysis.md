@@ -30,7 +30,7 @@ Step 2:  BED file
 
 ***
 
-Here the user will upload two bed files.  Click on the **_Submit button _** to process the upload.
+Here the user will upload two bed files.  Click on the **Submit button ** to process the upload.
 <kbd>!![image summary](http://biomlearn.uccs.edu/static/image/bed.jpg)<kbd>!
 
 ***
