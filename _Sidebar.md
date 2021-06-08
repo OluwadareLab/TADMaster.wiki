@@ -9,7 +9,7 @@
 
 # **Visualization and Analysis**
 * [Step 1: Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#input)
-* [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#step2-bed-file)
+* [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#step-2--bed-file)
 * [Step 3: Review](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#step-3-review)
  
 # **Reupload Previous Jobs**
