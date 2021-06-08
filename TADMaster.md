@@ -2,7 +2,7 @@
 
 ***
 <h3>
-Step 1: Input
+Step 1: Job Information
 </h3>
 
 ***
