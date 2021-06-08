@@ -34,11 +34,6 @@ Here the user will upload two bed files.  Click on the **_Submit button_** to pr
 <kbd>!![image summary](http://biomlearn.uccs.edu/static/image/bed.jpg)<kbd>!
 
 ***
-<h3>
-Step 3: Review
-</h3>
-
-***
 
 Finally, you get the submission report:
 <kbd>!![image summary](http://biomlearn.uccs.edu/static/image/success.jpg)<kbd>!
