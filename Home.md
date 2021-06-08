@@ -4,7 +4,7 @@
         </h2>
 
 
-<img src="http://biomlearn.uccs.edu/static/image/testing.jpg" width="900" height="800">
+<img src="http://biomlearn.uccs.edu/static/image/testing.jpg" width="900" height="700">
 <p>
 	The groundbreaking work by Dixon et al., 2012 revealed the existence of regions with more within-interaction or self-interacting regions called Topologically Associated Domains. Topological associated domains, or TADs, are regions where interactions occur much more frequently than with outside regions (Figure Above). 
 	
