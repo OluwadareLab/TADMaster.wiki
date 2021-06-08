@@ -2,7 +2,7 @@
 * [Home](https://github.com/OluwadareLab/TADMaster/wiki#-------------tadmaster-a-comprehensive-web-based-tool-for-analysis-of-topologically-associated-domain-detection-methods---------)
 
 # **TADMaster**
-* [Step 1: Input](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-1-input)
+* [Step 1: Job Information](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-1-input)
 * [Step 2: Normalization](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-2-normalization)
 * [Step 3: Methods](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-3-method)
 * [Step 4: Review and Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-4-review-and-data-upload)
