@@ -47,7 +47,7 @@ Select the TAD Methods to use for the TAD extraction out of the 12 provided. **S
 **Please note:**
 
 We selected four methods: Armatus, Catch, DI, and Topdom
-<kbd>![image summary](http://biomlearn.uccs.edu/static/image/methods.jpg)</kbd>
+<kbd>![image summary](http://biomlearn.uccs.edu/static/image/methods.png)</kbd>
 
 ***
 <h3>
