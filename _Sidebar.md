@@ -12,7 +12,7 @@
 * [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#step-2--bed-file)
  
 # **Reupload Previous Jobs**
-* [Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
+* [How to Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
 
 # **TADMaster Visualization and Comparative Analysis Page**
 * [Example hESC Chr 19, Dixon et al. | Nature 2012](http://biomlearn.uccs.edu/TADMaster/visualize_example/412/)
