@@ -18,5 +18,6 @@
 # **TADMaster Visualization and Comparative Analysis Page**
 * [Example hESC Chr 19, Dixon et al. | Nature 2012](http://biomlearn.uccs.edu/TADMaster/visualize_example/412/)
 * [Example hESC Chr 21, Dixon et al. | Nature 2012](http://biomlearn.uccs.edu/TADMaster/visualize_example/352/)
-# **Add more .bed files to compare in Visualization and Comparative Analysis Page**
+
+# **Add more .bed TAD files to compare in Visualization and Comparative Analysis Page**
 * [How to Add more .bed files]
