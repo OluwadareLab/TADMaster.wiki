@@ -7,9 +7,11 @@
 * [Step 3: Methods](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-3-method)
 * [Step 4: Review and Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-4-review-and-data-upload)
 
-# **Visualization and Analysis**
+# **Visualization and Analysis from .bed files **
 * [Step 1: Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#input)
 * [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#step-2--bed-file)
  
 # **Reupload Previous Jobs**
 * [Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
+
+# **TADMaster Visualization and Comparative Analysis Page**
