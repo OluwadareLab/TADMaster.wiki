@@ -21,7 +21,7 @@ Once you upload the correct dataset, the **tool automatically continues** to the
 
 *An example screenshot is provided below:*
 
-<kbd>![image summary](http://biomlearn.uccs.edu/static/image/analysis_input.png)<kbd>!
+<kbd>![image summary](http://biomlearn.uccs.edu/static/image/analysis_inputpage.png)<kbd>!
 
 ***
 <h3>
@@ -32,7 +32,7 @@ Step 2:  BED file
 
 Here the user will upload two bed files.  Click on the **_Submit button_** to process the upload.
 <kbd>!![image summary](http://biomlearn.uccs.edu/static/image/bed.jpg)<kbd>!
-
+Bed File Format to Upload: Download Example Bed Format
 ***
 
 Finally, you get the submission report:
