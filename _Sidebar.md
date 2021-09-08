@@ -15,4 +15,5 @@
 * [Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
 
 # **TADMaster Visualization and Comparative Analysis Page**
-* * [Example hESC Chr 19, Dixon et al. | Nature 2012](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
+* [Example hESC Chr 19, Dixon et al. | Nature 2012](http://biomlearn.uccs.edu/TADMaster/visualize_example/412/)
+* [Example hESC Chr 21, Dixon et al. | Nature 2012](http://biomlearn.uccs.edu/TADMaster/visualize_example/352/)
