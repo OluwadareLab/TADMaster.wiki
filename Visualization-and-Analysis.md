@@ -27,7 +27,7 @@ Once you upload the correct dataset, the **tool automatically continues** to the
 
 ***
 <h3>
-Step 2:  BED file
+Step 2:  Upload BED file
 </h3>
 
 ***
