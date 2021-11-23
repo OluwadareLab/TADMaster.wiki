@@ -10,7 +10,7 @@
 
 # **Visualization and Analysis from .bed files**
 * [Step 1: Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#input)
-* [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#step-2--bed-file)
+* [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#step-2--upload-bed-file)
 * [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#receive-mail-about-result)
 * [Download Example Bed File Format Accepted](http://biomlearn.uccs.edu/static/image/Example_Bed_Format.bed)
  
