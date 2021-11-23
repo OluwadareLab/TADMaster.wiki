@@ -44,6 +44,6 @@ The full TADMaster suite:
 </h3>
 
 ***
-* [TADMaster: for the detection and the Comparative analysis of TADs extracted from multiple method](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster)
-* [Visualization and Analysis from .bed files](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis)
+* [TADMaster](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster)
+* [TADMaster Plus: for the detection and the Comparative analysis of TADs extracted from multiple method](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus)
 * [Reupload and visualization previously Submitted jobs](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs)
