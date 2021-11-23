@@ -13,11 +13,11 @@ Step 1: Job Information
 | --- | --- | --- |
 | Hi-C Format |	Select the format that your input contact Hi-C data is in. We have provided 5 formats which are .hic, .cool, .h5, Square matrix (NxN), Sparse matrix (three-column) | Select SPARSE MATRIX |
 |Title | Provide a title for your job submission | Example Job Submission Chr4 |
-|Description|	Provide a brief description for this Job. This will be helpful in case you make multiple submissions | Example Matrix dataset from 40-42.5Mb region of GM12878 dataset chromosome 4 |
 |Chromosome| Our tool can only extract TAD per chromosome. Hence specify the chromosome number for this job. **Number only** | 4 |
+|Description|	Provide a brief description for this Job. This will be helpful in case you make multiple submissions | Example Matrix dataset from 40-42.5Mb region of GM12878 dataset chromosome 4 |
 |Email|	Provide the email address where we would send you a notification when your job is completed. Please confirm that the email address you provide is correct| "your email address" |
 |Resolution |	Resolution for the input contact matrix in basepairs. For example 40kb = 40000, 10kb = 10000  | 10000 |
-|Contact Matrix| Upload the contact matrix in the format specified |[Download and Upload the Example Dataset provided Here](http://biomlearn.uccs.edu/static/image/GM12878_10kb_Chr4_40Mb_42.5Mb.txt)|
+
 
 Click on the **_Next Button_** to continue
 *An example screenshot is provided below:*
@@ -62,7 +62,7 @@ Step 4: Review and Data Upload
 * Press the Back Button to Go back and make changes to your settings.
 * The form will be automatically submitted once you submit the input data.  
 
-For this example, we use [mESC Chromosome 19](http://biomlearn.uccs.edu/static/image/uij.chr19)
+For this example, Upload the contact matrix in the format specified[Download and Upload the Example Dataset provided Here](http://biomlearn.uccs.edu/static/image/GM12878_10kb_Chr4_40Mb_42.5Mb.txt)
 
 <kbd>![image summary](http://biomlearn.uccs.edu/static/image/review.png)</kbd>
 
@@ -83,5 +83,5 @@ View Result for Submitted Job
 
 ***
 
-[See Result for this Submission](http://biomlearn.uccs.edu/TADMaster/visualize_example/412/)
+[See Result for this Submission](http://biomlearn.uccs.edu/TADMaster/visualize/479/)
 
