@@ -62,7 +62,8 @@ Step 4: Review and Data Upload
 * Press the Back Button to Go back and make changes to your settings.
 * The form will be automatically submitted once you submit the input data.  
 
-For this example, Upload the contact matrix in the format specified[Download and Upload the Example Dataset provided Here](http://biomlearn.uccs.edu/static/image/GM12878_10kb_Chr4_40Mb_42.5Mb.txt)
+For this example, Upload the contact matrix in the format specified
+[Download and Upload the Example Dataset provided Here](http://biomlearn.uccs.edu/static/image/GM12878_10kb_Chr4_40Mb_42.5Mb.txt)
 
 <kbd>![image summary](http://biomlearn.uccs.edu/static/image/review.png?)</kbd>
 
