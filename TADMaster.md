@@ -22,7 +22,7 @@ Step 1: Job Information
 Click on the **_Next Button_** to continue
 *An example screenshot is provided below:*
 
-<kbd>![image summary](http://biomlearn.uccs.edu/static/image/input.png)</kbd>
+<kbd>![image summary](http://biomlearn.uccs.edu/static/image/input.png?)</kbd>
 
 ***
 <h3>
@@ -48,7 +48,7 @@ Select the TAD Methods to use for the TAD extraction out of the 12 provided. **S
 **Please note:**
 
 We selected to methods: Armatus and Topdom
-<kbd>![image summary](http://biomlearn.uccs.edu/static/image/methods.png)</kbd>
+<kbd>![image summary](http://biomlearn.uccs.edu/static/image/methods.png?)</kbd>
 
 ***
 <h3>
@@ -64,7 +64,7 @@ Step 4: Review and Data Upload
 
 For this example, Upload the contact matrix in the format specified[Download and Upload the Example Dataset provided Here](http://biomlearn.uccs.edu/static/image/GM12878_10kb_Chr4_40Mb_42.5Mb.txt)
 
-<kbd>![image summary](http://biomlearn.uccs.edu/static/image/review.png)</kbd>
+<kbd>![image summary](http://biomlearn.uccs.edu/static/image/review.png?)</kbd>
 
 ***
 <h3>
