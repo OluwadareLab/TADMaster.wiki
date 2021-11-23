@@ -77,7 +77,7 @@ Finally, you get the submission report:
 
 ***
 <h3>
-Receive Mail about Result
+View Result for Submitted Job
 </h3>
 
 ***
