@@ -79,4 +79,8 @@ Finally, you get the submission report:
 <h3>
 Receive Mail about Result
 </h3>
-   See Result here: [hr 19 Nature Dixon et al, 2012 mESC Data] (http://biomlearn.uccs.edu/TADMaster/visualize_example/412/)
+
+***
+
+[See Result for this Submission](http://biomlearn.uccs.edu/TADMaster/visualize_example/412/)
+
