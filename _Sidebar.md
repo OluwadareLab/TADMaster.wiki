@@ -6,6 +6,7 @@
 * [Step 2: Normalization](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-2-normalization)
 * [Step 3: Methods](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-3-method)
 * [Step 4: Review and Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-4-review-and-data-upload)
+* [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#receive-mail-about-result)
 
 # **Visualization and Analysis from .bed files**
 * [Step 1: Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#input)
