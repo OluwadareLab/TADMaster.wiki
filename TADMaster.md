@@ -77,6 +77,7 @@ Finally, you get the submission report:
   <kbd>![image summary](http://biomlearn.uccs.edu/static/image/Success.png)</kbd>
 
 ***
+<!--
 <h3>
 View Result for Submitted Job
 </h3>
@@ -85,3 +86,4 @@ View Result for Submitted Job
 
 [See Result for this Submission](http://biomlearn.uccs.edu/TADMaster/visualize/479/)
 
+--!>
