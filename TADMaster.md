@@ -22,7 +22,7 @@ Step 1: Job Information
 Click on the **_Next Button_** to continue
 *An example screenshot is provided below:*
 
-
+<kbd>![image summary](http://biomlearn.uccs.edu/static/image/input.png)</kbd>
 
 ***
 <h3>
