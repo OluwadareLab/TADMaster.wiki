@@ -33,8 +33,9 @@ Step 2:  Upload BED file
 ***
 
 Here the user will upload two bed files.  Click on the **_Submit button_** to process the upload.
-Bed File Format to Upload: 
-[Download Example Bed Format](http://biomlearn.uccs.edu/static/image/Example_Bed_Format.bed)
+Example Bed Files Upload: 
+[BED EXAMPLE1](http://biomlearn.uccs.edu/static/image/bedExample1.bed) |
+[BED EXAMPLE2](http://biomlearn.uccs.edu/static/image/bedExample2.bed)
 <kbd>!![image summary](http://biomlearn.uccs.edu/static/image/bed.jpg)<kbd>!
 
 ***
