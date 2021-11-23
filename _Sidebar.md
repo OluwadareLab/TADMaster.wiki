@@ -23,3 +23,6 @@
 
 # **Add more .bed TAD files to compare in Visualization and Comparative Analysis Page**
 * [Video Demo:How to Add more .bed files]( https://youtu.be/sXxrU3XSRxM)
+
+# ** wWbsite's browser compatibility on the help page**
+* [Information]()
