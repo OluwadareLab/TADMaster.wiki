@@ -6,13 +6,13 @@
 * [Step 2: Normalization](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-2-normalization)
 * [Step 3: Methods](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-3-method)
 * [Step 4: Review and Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-4-review-and-data-upload)
-* [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#receive-mail-about-result)
+<!--* [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#receive-mail-about-result)-->
 
 # **Visualization and Analysis from .bed files**
 * [Step 1: Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#input)
 * [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#step-2--upload-bed-file)
-* [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#view-result-for-submitted-job)
 * [Download Example Bed File Format Accepted](http://biomlearn.uccs.edu/static/image/Example_Bed_Format.bed)
+<!--* [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/Visualization-and-Analysis#view-result-for-submitted-job)-->
  
 # **Reupload Previous Jobs**
 * [How to Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
