@@ -40,7 +40,16 @@ Example Bed Files Upload:
 
 ***
 
+
 Finally, you get the submission report:
 <kbd>!![image summary](http://biomlearn.uccs.edu/static/image/success.jpg)<kbd>!
 
+***
+<h3>
+View Result for Submitted Job
+</h3>
+
+***
+
+[See Result for this Submission]()
 
