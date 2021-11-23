@@ -1,6 +1,12 @@
 # **Introduction**
 * [Home](https://github.com/OluwadareLab/TADMaster/wiki#-------------tadmaster-a-comprehensive-web-based-tool-for-analysis-of-topologically-associated-domain-detection-methods---------)
 
+# **TADMaster**
+* [Step 1: Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#input)
+* [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-2--upload-bed-file)
+* [Download Example Bed File Format Accepted](http://biomlearn.uccs.edu/static/image/Example_Bed_Format.bed)
+<!--* [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#view-result-for-submitted-job)-->
+ 
 # **TADMaster Plus**
 * [Step 1: Job Information](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#step-1-input)
 * [Step 2: Normalization](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#step-2-normalization)
@@ -8,12 +14,7 @@
 * [Step 4: Review and Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#step-4-review-and-data-upload)
 <!--* [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#receive-mail-about-result)-->
 
-# **TADMaster**
-* [Step 1: Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#input)
-* [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-2--upload-bed-file)
-* [Download Example Bed File Format Accepted](http://biomlearn.uccs.edu/static/image/Example_Bed_Format.bed)
-<!--* [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#view-result-for-submitted-job)-->
- 
+
 # **Reupload Previous Jobs**
 * [How to Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
 
