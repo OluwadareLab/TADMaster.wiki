@@ -12,7 +12,7 @@
 * [Step 2: Normalization](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#step-2-normalization)
 * [Step 3: Methods](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#step-3-method)
 * [Step 4: Review and Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#step-4-review-and-data-upload)
-* [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#receive-mail-about-result)
+* [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#view-result-for-submitted-job)
 
 
 # **Reupload Previous Jobs**
