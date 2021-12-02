@@ -75,7 +75,7 @@ Submission Message
 ***
 
 Finally, you get the submission report:
-  <kbd>![image summary](http://biomlearn.uccs.edu/static/image/success.png?)</kbd>
+  <kbd>![image summary](http://biomlearn.uccs.edu/static/image/success.jpg?)</kbd>
 
 ***
 
