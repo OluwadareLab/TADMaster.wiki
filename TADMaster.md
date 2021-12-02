@@ -51,5 +51,5 @@ View Result for Submitted Job
 
 ***
 
-[See Result for this Submission]()
+[See the Result for this Submission](http://biomlearn.uccs.edu/TADMaster/visualize_example/479/)
 
