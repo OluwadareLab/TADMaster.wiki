@@ -15,7 +15,7 @@ Step 1: Data Upload
 |Title | Provide a title for your job submission |  Example Job Submission Chr4|
 |Description|	Provide a brief description for this Submission. This will be helpful in case you make multiple submissions | Example Matrix dataset from 40-42.5Mb region of GM12878 dataset chromosome 4|
 |Chromosome| Our tool can only extract TAD per chromosome. Hence specify the chromosome number for this job. **Number only** |4 |
-|Email|	Provide the email address where we would send you a notification when your job is completed. Please confirm that the email address you provide is correct(**optional**)| "your email address" |
+|Email|	Provide the email address where we would send you a notification when your job is completed. Please confirm that the email address you provide is correct(**Optional**)| "your email address" or leave blank |
 |Resolution |	Resolution for the input contact matrix in basepairs. For example 40kb = 40000, 10kb = 10000  | 10000 |
 |Contact Matrix| Upload the contact matrix in the format specified |[Download and Upload the Example Dataset provided Here](http://biomlearn.uccs.edu/static/image/GM12878_10kb_Chr4_40Mb_42.5Mb.txt)|
 
