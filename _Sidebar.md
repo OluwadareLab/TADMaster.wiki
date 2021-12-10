@@ -17,7 +17,7 @@
 # **How to Reupload Previous Jobs**
 * [How to Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
 
-# **How to Interprete Result Obtained**
+# **How to Interpret the Result Obtained**
 
 # **TADMaster Visualization and Comparative Analysis Page Esmaple**
 * [Example hESC Chr 19, Dixon et al. | Nature 2012](http://biomlearn.uccs.edu/TADMaster/visualize_example/412/)
