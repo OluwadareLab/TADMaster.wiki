@@ -1,5 +1,5 @@
 # **Introduction**
-* [Help Documentation and Tutorial Home](https://github.com/OluwadareLab/TADMaster/wiki#tadmaster-a-comprehensive-web-based-tool-for-analysis-of-topologically-associated-domain-detection-methods)
+* [Help Documentation and Tutorial Home](https://github.com/OluwadareLab/TADMaster/wiki#-help-documentation-and-tutorial)
 
 # **How to use TADMaster**
 * [Step 1: Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#input)
