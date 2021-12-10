@@ -1,5 +1,6 @@
-**Below you can upload previously submitted jobs or analysis as a zip file. If you do not have the zip of your previous job, then we recommend that you resubmit job or analysis. Thank you for using TADMaster**
+Below shows how you can upload previously submitted jobs again. All you need is a previously downloaded .zip file from a previous job submission. To securely perform this job upload, unrecognized jobs will NOT be uploaded.
 
+Download this [example data](http://biomlearn.uccs.edu/static/image/job_63dc16b8-4bff-46d3-aa0d-aeb5da77b46b.zip?) to test the Upload function
 ***
 <h3>
 Upload
