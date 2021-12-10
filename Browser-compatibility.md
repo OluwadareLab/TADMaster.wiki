@@ -1,5 +1,5 @@
 | OS|Version |Chrome|Firefox|Microsoft Edge|Safari|
 | --- |	---|---|---| ---|---|
-|Linux|	CentOS 7	|not tested|	61.0	|n/a|	n/a|
-|MacOS|	HighSierra	|not tested	|61.0|	n/a	|12.0|
-|Windows| 10|	not tested	|61.0	|42.17134.1.0|	n/a|
+|Linux|	Ubuntu	| 18.04.5 LTS|	93.0	|n/a|	n/a|
+|MacOS|	Monterey|96.0.4664.45 	|93.0|	n/a	|15.1|
+|Windows| 10|	96.0.4664.93|95.0	|96.0.1054.43|	n/a|
