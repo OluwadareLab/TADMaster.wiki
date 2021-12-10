@@ -12,4 +12,4 @@ Upload
 
 ***
 
-![image summary](http://biomlearn.uccs.edu/static/image/upload.jpg)
+![image summary](http://biomlearn.uccs.edu/static/image/upload.jpg?)
