@@ -14,8 +14,8 @@
 * [Step 4: Review and Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#step-4-review-and-data-upload)
 * [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster-Plus#view-result-for-submitted-job)
 
-# **How to Reupload Previous Jobs**
-* [How to Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload)
+# **How to Reupload Previous Run Jobs**
+* [How to Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload-previous-run-jobs)
 
 # **How to Interpret the Result Obtained**
 
