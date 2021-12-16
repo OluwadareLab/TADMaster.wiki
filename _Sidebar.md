@@ -18,7 +18,7 @@
 * [How to Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload-previous-run-jobs)
 
 # **How to Interpret the Result Returned**
-[Video Demonstration: How To Interpret The Results Returned: Using Example Output Result](https://youtu.be/E56BavyQ-Dk)
+[Video Demonstration: How To Interpret the Results Returned: Using Example Output Result](https://youtu.be/E56BavyQ-Dk)
 
 # **TADMaster Visualization and Comparative Analysis Page Example**
 * [Example hESC Chr 19, Dixon et al. | Nature 2012](http://biomlearn.uccs.edu/TADMaster/visualize_example/412/)
