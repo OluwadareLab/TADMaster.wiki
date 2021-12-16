@@ -18,13 +18,14 @@
 * [How to Upload](https://github.com/OluwadareLab/TADMaster/wiki/Reupload-Previous-Jobs#upload-previous-run-jobs)
 
 # **How to Interpret the Result Returned**
+[Video Demonstration: How To Interpret The Results Returned: Using Example Output Result](https://youtu.be/E56BavyQ-Dk)
 
 # **TADMaster Visualization and Comparative Analysis Page Example**
 * [Example hESC Chr 19, Dixon et al. | Nature 2012](http://biomlearn.uccs.edu/TADMaster/visualize_example/412/)
 * [Example hESC Chr 21, Dixon et al. | Nature 2012](http://biomlearn.uccs.edu/TADMaster/visualize_example/352/)
 
 # **How to Add more .bed TAD files to compare in Visualization and Comparative Analysis Page**
-* [Video Demo:How to Add more .bed files]( https://youtu.be/sXxrU3XSRxM)
+* [Video Demonstration:How to Add more .bed files]( https://youtu.be/sXxrU3XSRxM)
 
 
 # **Website's browser compatibility on the help page**
