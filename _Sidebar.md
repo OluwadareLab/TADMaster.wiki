@@ -4,7 +4,7 @@
 # **How to use TADMaster**
 * [Step 1: Data Upload](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#input)
 * [Step 2: Bed file](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#step-2--upload-bed-file)
-* [Bed file Formats Accepted](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster/_edit#-bed-file-formats-accepted-)
+* [Bed file Formats Accepted](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#-bed-file-formats-accepted-)
 * [Download Example Bed File Format Accepted](http://biomlearn.uccs.edu/static/image/Example_Bed_Format.bed)
 * [View Result for Submitted Job](https://github.com/OluwadareLab/TADMaster/wiki/TADMaster#view-result-for-submitted-job)
  
