@@ -38,9 +38,44 @@ Here the user will upload two bed files.  Click on the **_Submit button_** to pr
 [Download Sample BED EXAMPLE2](http://biomlearn.uccs.edu/static/image/bedExample2.bed)
 <kbd>!![image summary](http://biomlearn.uccs.edu/static/image/bed.jpg)<kbd>!
 
+***
+<h3> BED File Formats Accepted </h3>
 
 ***
 
+<h3> File Format 1:</h3>
+The three fields are tab-separated: <br>
+1. chrom - name of the chromosome or scaffold. Any valid seq_region_name can be used, and chromosome names can be given with or without the 'chr' prefix. <br>
+2. chromStart - Start position of the feature in standard chromosomal coordinates (i.e. first base is 0). <br>
+3. chromEnd - End position of the feature in standard chromosomal coordinates <br>
+
+````
+chr7	50000	150000
+chr7	150000	230000
+chr7	230000	320000
+chr7	320000	440000
+chr7	440000	520000
+chr7	520000	730000
+chr7	730000	920000
+````
+***
+
+<h3> File Format 2:</h3>
+The two fields are comma-separated: <br>
+1. chromStart - Start position of the feature in standard chromosomal coordinates (i.e. first base is 0). <br>
+2. chromEnd - End position of the feature in standard chromosomal coordinates <br>
+
+````
+50000,150000
+150000,230000
+230000,320000
+320000,440000
+440000,520000
+520000,730000
+730000,920000
+````
+
+***
 
 Finally, you get the submission report:
 <kbd>!![image summary](http://biomlearn.uccs.edu/static/image/success.jpg?)<kbd>!
