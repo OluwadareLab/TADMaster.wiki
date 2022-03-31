@@ -32,11 +32,12 @@ Step 2:  Upload BED file
 
 ***
 
-Here the user will upload two bed files.  Click on the **_Submit button_** to process the upload.
-Example Bed Files Upload: 
-[BED EXAMPLE1](http://biomlearn.uccs.edu/static/image/bedExample1.bed) |
-[BED EXAMPLE2](http://biomlearn.uccs.edu/static/image/bedExample2.bed)
+Here the user will upload two bed files.  Click on the **_Submit button_** to process the upload.<br>
+**_Example Bed Files Upload:_** <br>
+[Download Sample BED EXAMPLE1](http://biomlearn.uccs.edu/static/image/bedExample1.bed) |
+[Download Sample BED EXAMPLE2](http://biomlearn.uccs.edu/static/image/bedExample2.bed)
 <kbd>!![image summary](http://biomlearn.uccs.edu/static/image/bed.jpg)<kbd>!
+
 
 ***
 
