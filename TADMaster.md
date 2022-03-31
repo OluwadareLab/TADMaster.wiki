@@ -44,7 +44,7 @@ Here the user will upload two bed files.  Click on the **_Submit button_** to pr
 ***
 
 <h3> File Format 1:</h3>
-The three fields are tab-separated: <br>
+The three fields in each feature line are tab-separated: <br>
 1. chrom - name of the chromosome or scaffold. Any valid seq_region_name can be used, and chromosome names can be given with or without the 'chr' prefix. <br>
 2. chromStart - Start position of the feature in standard chromosomal coordinates (i.e. first base is 0). <br>
 3. chromEnd - End position of the feature in standard chromosomal coordinates <br>
@@ -61,7 +61,7 @@ chr7	730000	920000
 ***
 
 <h3> File Format 2:</h3>
-The two fields are comma-separated: <br>
+The first two fields in each feature line are comma-separated: <br>
 1. chromStart - Start position of the feature in standard chromosomal coordinates (i.e. first base is 0). <br>
 2. chromEnd - End position of the feature in standard chromosomal coordinates <br>
 
