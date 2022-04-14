@@ -33,8 +33,9 @@ The full TADMaster suite:
 
 ***
 
-* Provide a one-stop-shop for TAD analysis that combines over 15 TAD detection algorithms to provide statistically significant results with real-world application
-* Easy to use online tool requiring no installation for TAD analysis and assessment
+* Provide a one-stop-shop for TAD analysis that combines 12 TAD detection algorithms to provide statistically significant results with real-world application
+* Easy to use online tool requiring no installation for TAD analysis and assessment.
+* Also available as a Containarized application that can be run locally on any platform
 * Provide side-by-side comparison of outputs from different TAD detection algorithms
 * Give researchers access to different perspectives based on machine learning, statistical analysis, and mathematical model-based algorithms.
 
