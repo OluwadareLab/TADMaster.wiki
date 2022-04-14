@@ -2,7 +2,42 @@
 
 ***
 <h3>
-Step 1: Data Upload
+Step 1: Decide Contact Matrix Upload or Not
+</h3>
+
+***
+
+<kbd>![image summary](http://biomlearn.uccs.edu/static/image/tadmaster_prompt.png)<kbd>!
+
+**Follow STEP 2A, if you choose No**
+**Follow STEP 2B, if choose Yes**
+
+<br>
+
+***
+<h3>
+Step 2A:  Data Upload with No Contact Matrix 
+</h3>
+***
+
+| Field	|  Description	| Exmaple |
+| --- | --- | --- |
+|Title | Provide a title for your job submission |  Example Job Submission Chr4|
+|Description|	Provide a brief description for this Submission. This will be helpful in case you make multiple submissions | Example Matrix dataset from 40-42.5Mb region of GM12878 dataset chromosome 4|
+|Chromosome| Our tool can only extract TAD per chromosome. Hence specify the chromosome number for this job. **Number only** |4 |
+|Email|	Provide the email address where we would send you a notification when your job is completed. Please confirm that the email address you provide is correct(**Optional**)| "your email address" or leave blank |
+|Resolution |	Resolution for the input contact matrix in basepairs. For example 40kb = 40000, 10kb = 10000  | 10000 |
+
+Click Next Button to Continue
+
+*An example screenshot is provided below:*
+
+<kbd>![image summary](http://biomlearn.uccs.edu/static/image/no_contact_matrix_upload.png)<kbd>!
+
+
+***
+<h3>
+Step 2B: Data Upload with Contact Matrix 
 </h3>
 
 ***
