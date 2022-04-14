@@ -9,7 +9,7 @@ Step 1: Decide Contact Matrix Upload or Not
 
 <kbd>![image summary](http://biomlearn.uccs.edu/static/image/tadmaster_prompt.png)<kbd>!
 
-**Follow STEP 2A, if you choose No**
+**Follow STEP 2A, if you choose No** <br>
 **Follow STEP 2B, if choose Yes**
 
 <br>
